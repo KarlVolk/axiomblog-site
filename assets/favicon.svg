@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 36 440 440" role="img" aria-label="Owl">
+  <style>
+    .ink   { fill: #000; stroke: #000; }
+    .paper { fill: #fff; stroke: #fff; }
+    @media (prefers-color-scheme: dark) {
+      .ink   { fill: #fff; stroke: #fff; }
+      .paper { fill: #000; stroke: #000; }
+    }
+  </style>
+
+  <!-- Feet (drawn first so the body overlaps their tops) -->
+  <g class="ink" stroke-width="20" stroke-linecap="round">
+    <line x1="194" y1="424" x2="186" y2="452"/>
+    <line x1="214" y1="424" x2="214" y2="456"/>
+    <line x1="234" y1="424" x2="242" y2="452"/>
+    <line x1="278" y1="424" x2="270" y2="452"/>
+    <line x1="298" y1="424" x2="298" y2="456"/>
+    <line x1="318" y1="424" x2="326" y2="452"/>
+  </g>
+
+  <!-- Body and ear tufts as one silhouette -->
+  <path class="ink" stroke-width="0" d="
+    M 256 446
+    C 168 446 112 392 112 302
+    L 112 196
+    C 112 154 118 104 132 64
+    Q 138 48 152 56
+    C 182 80 212 98 256 98
+    C 300 98 330 80 360 56
+    Q 374 48 380 64
+    C 394 104 400 154 400 196
+    L 400 302
+    C 400 392 344 446 256 446 Z"/>
+
+  <!-- Eyes: white iris, black pupil in both schemes. The paper-coloured
+       disc behind them is invisible in light mode and becomes a dark ring
+       in dark mode, so the eyes are never inverted. -->
+  <circle class="paper" stroke-width="0" cx="192" cy="208" r="56"/>
+  <circle class="paper" stroke-width="0" cx="320" cy="208" r="56"/>
+  <circle fill="#fff" cx="192" cy="208" r="42"/>
+  <circle fill="#fff" cx="320" cy="208" r="42"/>
+  <circle fill="#000" cx="200" cy="214" r="27"/>
+  <circle fill="#000" cx="312" cy="214" r="27"/>
+
+  <!-- Beak -->
+  <path class="paper" d="M 240 264 L 272 264 L 256 294 Z"
+        stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Wings -->
+  <g class="paper" stroke-width="22" stroke-linecap="round" style="fill: none">
+    <path d="M 148 286 Q 140 344 170 396"/>
+    <path d="M 364 286 Q 372 344 342 396"/>
+  </g>
+
+</svg>
